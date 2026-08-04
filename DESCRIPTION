@@ -1,0 +1,28 @@
+Package: WZR2017
+Type: Package
+Title: Causal Effects with Outcomes Truncated by Death
+Version: 0.1.0
+Authors@R: person(
+    given = "Jimin",
+    family = "Xu",
+    role = c("aut", "cre"),
+    email = "jimin.xu@duke.edu")
+Description: An implementation of the identification and estimation methods for
+    the survivor average causal effect (SACE) developed in Wang, Zhou and
+    Richardson (2017) <doi:10.1093/biomet/asx034>. Provides three estimators
+    corresponding to identification under the exclusion restriction, stochastic
+    monotonicity, and no-interaction assumptions, together with a naive
+    among-survivors regression baseline, a bootstrap routine for standard errors
+    and confidence intervals, and a data generator reproducing the simulation
+    design of the original paper.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports:
+    MASS,
+    numDeriv,
+    stats
+RoxygenNote: 7.3.1
+Roxygen: list(markdown = TRUE)
+NeedsCompilation: no
+URL: https://github.com/xjm2003/WZR2017
+BugReports: https://github.com/xjm2003/WZR2017/issues
